@@ -1,89 +1,82 @@
 <p align="center">
-  <img src="profile-banner.svg" alt="Md Naushad - PhD Research Scholar at NIT Sikkim | Mental Health Monitoring, Time Series Forecasting, Deep Learning, and Quantum ML" />
+  <img src="profile-banner.svg" alt="Md Naushad — PhD Research Scholar at NIT Sikkim" />
 </p>
 
 <h1 align="center">Md Naushad</h1>
 
 <p align="center">
-  <strong>PhD Research Scholar at NIT Sikkim | Mental Health Monitoring Systems | Time Series &amp; Forecasting | ML, Deep Learning &amp; Quantum Computing</strong>
+  PhD Research Scholar in Computer Science &amp; Engineering &middot; <strong>NIT Sikkim</strong>, India<br />
+  Mental Health Monitoring &middot; Time-Series Forecasting &middot; Deep Learning &middot; Quantum ML
 </p>
 
 <p align="center">
-  <a href="https://github.com/mnaushad849n?tab=followers">
-    <img src="https://img.shields.io/github/followers/mnaushad849n?style=for-the-badge&logo=github&color=181717" alt="GitHub followers" />
-  </a>
-  <a href="https://www.linkedin.com/in/md-naushad-a9baa9184">
-    <img src="https://img.shields.io/badge/LinkedIn-Md%20Naushad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:md92927@gmail.com">
-    <img src="https://img.shields.io/badge/Email-md92927%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://mnaushad849n.github.io/mindfolio/"><img src="https://img.shields.io/badge/Research%20Tool-Mindfolio-0F766E?style=flat-square" alt="Mindfolio Live App" /></a>
+  <a href="https://www.linkedin.com/in/md-naushad-a9baa9184"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:md92927@gmail.com"><img src="https://img.shields.io/badge/Email-md92927%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-## Research Profile
+### About
 
-I am a PhD Research Scholar in Computer Science at **NIT Sikkim**, working at the intersection of **AI-driven mental health monitoring systems**, **time-series forecasting**, **deep learning**, and **quantum computing**. My work explores intelligent, interpretable, and reproducible models for behavioral pattern recognition, predictive analytics, environmental forecasting, and decision-support workflows.
+I am a PhD Research Scholar in Computer Science at the **National Institute of Technology (NIT) Sikkim**. My research focuses on **AI-driven mental health monitoring systems**, **time-series and environmental forecasting**, **deep learning**, and **quantum machine learning**, with an emphasis on building interpretable, privacy-conscious, and reproducible research software.
 
-## Research Focus
+Open to research collaborations, co-authorship discussions, and open-source scientific tooling.
 
-| Focus | Description |
-| --- | --- |
-| **Mental Health Monitoring** | AI-based systems for mental health assessment, recommender systems, and decision support |
-| **Time Series & Forecasting** | Deep learning and attention-based hybrid models for temporal and environmental prediction (e.g., PM2.5) |
-| **Quantum Computing & QML** | Exploring quantum-inspired and hybrid quantum-classical approaches for healthcare AI |
-| **Applied AI & LLM Systems** | Practical tools, LangChain memory architectures, and local-first research software |
-| **Explainable & Reproducible ML** | Structured experiments, clear metrics, automated checks, and documented workflows |
+---
 
-## Featured Public Repositories
+### Research Interests
 
-| Repository | Stack | What It Does |
+- **Mental Health Monitoring &amp; Healthcare AI:** intelligent assessment, recommender systems, and decision-support workflows
+- **Time-Series &amp; Environmental Forecasting:** attention-based hybrid deep learning architectures for temporal prediction (including PM2.5 forecasting)
+- **Quantum Computing &amp; Quantum ML:** hybrid quantum-classical models for healthcare intelligence
+- **Applied AI &amp; LLM Systems:** memory architectures and local-first research tools
+- **Explainable &amp; Reproducible Research:** transparent evaluation protocols, automated checks, and open artifacts
+
+---
+
+### Academic Work &amp; Manuscripts
+
+- **PhD Research (Ongoing):** Mental health monitoring systems using machine learning, deep learning, and quantum computing (*NIT Sikkim*).
+- **Manuscript / Research Topic:** *Multi-Scale Attention-Based Hybrid Deep Learning Model for PM2.5 Prediction*.
+- **Manuscript / Research Topic:** *Deep Learning-Assisted Forensic Analysis*.
+
+> *Active manuscript codebases and private datasets are kept private during peer review. Public repositories below provide research tooling, software engineering examples, and reproducible ML foundations.*
+
+---
+
+### Selected Artifacts &amp; Repositories
+
+| Artifact | Description | Verification / Links |
 | --- | --- | --- |
-| **[mindfolio](https://github.com/mnaushad849n/mindfolio)** ([Live App](https://mnaushad849n.github.io/mindfolio/)) | TypeScript, React, Web Crypto | Local-first literature matrix and research planner for mental health monitoring, recommender systems, and decision support with encrypted IndexedDB storage (`PBKDF2-SHA-256` + `AES-GCM`). |
-| **[langchain_top5_memory](https://github.com/mnaushad849n/langchain_top5_memory)** | Python, Streamlit, LangChain | Interactive chatbot comparing five LangChain memory strategies (Buffer, Window, Summary, Summary + Buffer, Vector) across Gemini and Cohere with persistent JSON chat logs and unit tests. |
-| **[MLFirstProject](https://github.com/mnaushad849n/MLFirstProject)** | Python, scikit-learn | Five reproducible supervised ML workflows (classification & regression) separating training and inference via `Pipeline` and `joblib`, checked with Pylint CI. |
-| **[100DaysML](https://github.com/mnaushad849n/100DaysML)** | Jupyter, Python, SQL, Java | Structured learning workspace covering Python, SQL, ML, deep learning fundamentals, and applied mini-projects. |
+| **[mindfolio](https://github.com/mnaushad849n/mindfolio)** | Local-first literature matrix and research planner for mental health monitoring, recommender systems, and decision support. Stores optional encrypted workspaces in IndexedDB using Web Crypto (`PBKDF2-SHA-256`, 600k iterations, `AES-GCM`). | [Live App](https://mnaushad849n.github.io/mindfolio/) &middot; TypeScript &middot; React &middot; CI &middot; MIT |
+| **[langchain_top5_memory](https://github.com/mnaushad849n/langchain_top5_memory)** | Interactive Streamlit app comparing five classic LangChain memory strategies (*Buffer, Window, Summary, Summary + Buffer, Vector*) across Gemini and Cohere, with persistent JSON chat logs and deterministic tests. | Python &middot; Streamlit &middot; LangChain &middot; CI &middot; MIT |
+| **[MLFirstProject](https://github.com/mnaushad849n/MLFirstProject)** | Five supervised ML workflows (classification &amp; regression) separating training and inference via `scikit-learn` `Pipeline` and local `joblib` persistence, with automated Pylint and smoke-test CI across Python 3.10–3.12. | Python &middot; scikit-learn &middot; CI &middot; MIT |
+| **[100DaysML](https://github.com/mnaushad849n/100DaysML)** | Structured learning workspace covering Python, SQL, Java, machine learning, deep learning notebooks, and applied mini-projects supporting reproducible AI practice. | Jupyter &middot; Python &middot; SQL &middot; MIT |
 
-## Technical Stack
+---
 
-**Languages & Data**
+### Technical Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+| Domain | Tools &amp; Frameworks |
+| --- | --- |
+| **Languages** | Python, TypeScript, SQL, Java |
+| **ML &amp; Deep Learning** | scikit-learn, PyTorch, TensorFlow, NumPy, pandas |
+| **Quantum &amp; LLM** | Quantum ML exploration, LangChain, Streamlit |
+| **Web &amp; Engineering** | React, esbuild, Web Crypto API, Git, GitHub Actions |
 
-**AI, ML & Web**
+---
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+### Affiliation &amp; Teaching
 
-**Research & Engineering Tools**
+- **PhD Research Scholar** — Computer Science &amp; Engineering, NIT Sikkim, India
+- **Teaching &amp; Academic Experience** — Computer Science &amp; Engineering
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Quantum ML](https://img.shields.io/badge/Quantum%20ML-4C1D95?style=flat-square)
+---
 
-## Ongoing Academic Work
-
-- PhD research at NIT Sikkim on **mental health monitoring systems** using machine learning, deep learning, and quantum computing
-- Multi-scale attention-based hybrid deep learning models for **time-series & PM2.5 environmental prediction**
-- Deep learning-assisted forensic analysis
-- Teaching and academic mentoring in Computer Science and Engineering
-
-*(Note: active manuscript codebases are kept private during peer review; public repositories above showcase tools and reproducible foundations.)*
-
-## Connect
+### Connect
 
 - **GitHub:** [github.com/mnaushad849n](https://github.com/mnaushad849n)
-- **Live Research Tool:** [Mindfolio](https://mnaushad849n.github.io/mindfolio/)
-- **LinkedIn:** [Md Naushad](https://www.linkedin.com/in/md-naushad-a9baa9184)
+- **Research Tool:** [mnaushad849n.github.io/mindfolio](https://mnaushad849n.github.io/mindfolio/)
+- **LinkedIn:** [linkedin.com/in/md-naushad-a9baa9184](https://www.linkedin.com/in/md-naushad-a9baa9184)
 - **Email:** [md92927@gmail.com](mailto:md92927@gmail.com)
