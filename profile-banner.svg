@@ -1,6 +1,6 @@
 <svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Md Naushad profile banner</title>
-  <desc id="desc">Professional banner for AI, mental health monitoring, deep learning, and quantum computing research.</desc>
+  <desc id="desc">Banner for AI research in mental health monitoring, time series forecasting, deep learning, and quantum computing at NIT Sikkim.</desc>
   <rect width="1200" height="320" fill="#0F172A"/>
   <rect x="0" y="0" width="1200" height="320" fill="url(#grid)" opacity="0.18"/>
   <circle cx="1010" cy="90" r="110" fill="#14B8A6" opacity="0.14"/>
@@ -18,9 +18,9 @@
     <circle cx="1058" cy="249" r="6" fill="#BFDBFE"/>
   </g>
   <text x="72" y="118" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700">Md Naushad</text>
-  <text x="74" y="166" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">PhD Research Scholar | Mental Health Monitoring Systems</text>
-  <text x="74" y="214" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="23">Machine Learning • Deep Learning • Quantum Computing • Healthcare AI</text>
-  <text x="74" y="257" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="19">Building reproducible AI systems for intelligent health assessment and decision support</text>
+  <text x="74" y="166" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">PhD Research Scholar at NIT Sikkim</text>
+  <text x="74" y="214" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="21">Mental Health Monitoring • Time Series &amp; Forecasting • Deep Learning • Quantum ML</text>
+  <text x="74" y="257" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="19">Building reproducible AI systems for healthcare intelligence and decision support</text>
   <defs>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M36 0H0V36" stroke="#94A3B8" stroke-width="1"/>
